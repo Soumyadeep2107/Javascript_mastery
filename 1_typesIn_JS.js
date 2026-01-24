@@ -12,4 +12,5 @@ console.log(AccountNo); // will print 123456 as the outer scope variable is acce
 // AccountName= "Jane Doe"; // This will throw an error as const variables cannot be reassigned
 console.log(accountID);
 console.log(AccountAddress);
+console.table({AccountNo, AccountName, accountID, AccountAddress});// prints all variables in a tabular format
 
